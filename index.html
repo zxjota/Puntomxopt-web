@@ -1,1 +1,307 @@
-ww
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Puntomxopt</title>
+<style>
+    :root{
+        --brand:#2563eb;
+        --brand-dark:#1e3a8a;
+        --ink:#1f2937;
+        --muted:#6b7280;
+        --line:#e5e7eb;
+        --bg:#f8fafc;
+        --card:#ffffff;
+        --accent:#eff6ff;
+        --radius:16px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{
+        font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+        color:var(--ink);
+        background:var(--bg);
+        line-height:1.75;
+        font-size:16px;
+        -webkit-font-smoothing:antialiased;
+    }
+    /* Hero */
+    .hero{
+        background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 55%,#3b82f6 100%);
+        color:#fff;
+        padding:64px 24px 72px;
+        text-align:center;
+        position:relative;
+        overflow:hidden;
+    }
+    .hero::after{
+        content:"";
+        position:absolute;inset:0;
+        background:radial-gradient(circle at 20% 20%,rgba(255,255,255,.12),transparent 40%),
+                   radial-gradient(circle at 80% 60%,rgba(255,255,255,.10),transparent 45%);
+        pointer-events:none;
+    }
+    .hero .badge{
+        display:inline-block;
+        background:rgba(255,255,255,.15);
+        border:1px solid rgba(255,255,255,.25);
+        padding:6px 14px;
+        border-radius:999px;
+        font-size:13px;
+        letter-spacing:.08em;
+        text-transform:uppercase;
+        margin-bottom:18px;
+        backdrop-filter:blur(4px);
+    }
+    .hero h1{font-size:40px;font-weight:800;letter-spacing:-.02em;margin-bottom:14px;position:relative;}
+    .hero p{font-size:16px;opacity:.92;max-width:560px;margin:0 auto;position:relative;}
+    .hero .meta{margin-top:22px;font-size:13.5px;opacity:.8;position:relative;}
+    /* Layout */
+    .wrap{max-width:920px;margin:-40px auto 60px;padding:0 20px;position:relative;z-index:2;}
+    .card{
+        background:var(--card);
+        border:1px solid var(--line);
+        border-radius:var(--radius);
+        box-shadow:0 10px 30px rgba(15,23,42,.06);
+        padding:36px 40px;
+    }
+    /* TOC */
+    .toc{
+        background:var(--accent);
+        border:1px solid #dbeafe;
+        border-radius:12px;
+        padding:22px 26px;
+        margin-bottom:34px;
+    }
+    .toc h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--brand-dark);margin-bottom:12px;}
+    .toc ol{margin:0;padding-left:20px;columns:2;column-gap:32px;}
+    .toc li{margin:6px 0;break-inside:avoid;}
+    .toc a{color:var(--brand-dark);text-decoration:none;font-size:14.5px;font-weight:500;}
+    .toc a:hover{text-decoration:underline;}
+    /* Sections */
+    section{margin-bottom:30px;scroll-margin-top:24px;}
+    h2.sec{
+        font-size:22px;font-weight:700;color:var(--ink);
+        margin-bottom:12px;padding-bottom:8px;
+        border-bottom:2px solid var(--line);
+        display:flex;align-items:center;gap:10px;
+    }
+    h2.sec .num{
+        background:var(--brand);color:#fff;font-size:14px;font-weight:700;
+        width:28px;height:28px;border-radius:8px;display:inline-flex;
+        align-items:center;justify-content:center;flex:0 0 auto;
+    }
+    h3{font-size:17px;font-weight:650;margin:18px 0 8px;color:#374151;}
+    p{margin-bottom:12px;color:#374151;}
+    ul,ol{padding-left:22px;margin-bottom:12px;color:#374151;}
+    li{margin:6px 0;}
+    strong{color:#111827;}
+    a.mail{color:var(--brand);font-weight:600;text-decoration:none;}
+    a.mail:hover{text-decoration:underline;}
+    .highlight{
+        background:linear-gradient(90deg,#eff6ff,#f0fdfa);
+        border-left:4px solid var(--brand);
+        padding:14px 18px;border-radius:8px;margin:14px 0;font-size:15px;
+    }
+    .pill{
+        display:inline-block;background:#f1f5f9;border:1px solid var(--line);
+        padding:3px 10px;border-radius:999px;font-size:13px;color:#475569;margin:2px 4px 2px 0;
+    }
+    /* Footer */
+    .foot{
+        text-align:center;color:var(--muted);font-size:13.5px;
+        padding:30px 20px 50px;
+    }
+    .foot .brand{font-weight:700;color:var(--brand-dark);}
+    .to-top{
+        position:fixed;right:22px;bottom:22px;
+        background:var(--brand);color:#fff;border:none;
+        width:46px;height:46px;border-radius:50%;
+        font-size:20px;cursor:pointer;box-shadow:0 6px 16px rgba(37,99,235,.4);
+        opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;
+    }
+    .to-top.show{opacity:1;pointer-events:auto;}
+    .to-top:hover{transform:translateY(-2px);}
+    @media (max-width:640px){
+        .hero h1{font-size:30px;}
+        .card{padding:26px 22px;}
+        .toc ol{columns:1;}
+    }
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <span class="badge">Privacy Policy</span>
+    <h1>Privacy Policy</h1>
+    <p>How <strong>Puntomxopt</strong> collects, uses, and protects your information.</p>
+    <div class="meta">Last updated: December 24, 2025 &nbsp;•&nbsp; Effective: December 24, 2025</div>
+</header>
+
+<div class="wrap">
+<div class="card">
+
+    <div class="toc">
+        <h2>Contents</h2>
+        <ol>
+            <li><a href="#s1">Introduction</a></li>
+            <li><a href="#s2">Information We Collect</a></li>
+            <li><a href="#s3">How We Use Your Information</a></li>
+            <li><a href="#s4">Legal Basis for Processing</a></li>
+            <li><a href="#s5">Sharing &amp; Disclosure</a></li>
+            <li><a href="#s6">Data Retention</a></li>
+            <li><a href="#s7">Data Security</a></li>
+            <li><a href="#s8">Your Rights &amp; Choices</a></li>
+            <li><a href="#s9">Children's Privacy</a></li>
+            <li><a href="#s10">Third-Party Links</a></li>
+            <li><a href="#s11">International Data Transfers</a></li>
+            <li><a href="#s12">Changes to This Policy</a></li>
+            <li><a href="#s13">Contact Us</a></li>
+        </ol>
+    </div>
+
+    <section id="s1">
+        <h2 class="sec"><span class="num">1</span> Introduction</h2>
+        <p>Welcome to <strong>Puntomxopt</strong> ("we," "our," or "us"). We respect your privacy and are committed to protecting your personal information. This Privacy Policy explains what data we collect, how we use it, and the rights you have regarding that data when you use our application and related services (the "Service").</p>
+        <p>By using Puntomxopt, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use the Service.</p>
+    </section>
+
+    <section id="s2">
+        <h2 class="sec"><span class="num">2</span> Information We Collect</h2>
+        <p>We may collect the following types of information:</p>
+        <h3>2.1 Information You Provide</h3>
+        <ul>
+            <li><strong>Account information</strong> — such as your name, email address, and login credentials when you register.</li>
+            <li><strong>Profile data</strong> — preferences, settings, and any content you choose to submit.</li>
+            <li><strong>Communications</strong> — messages you send us when contacting support or requesting information.</li>
+        </ul>
+        <h3>2.2 Information Collected Automatically</h3>
+        <ul>
+            <li><strong>Device information</strong> — device model, operating system, unique device identifiers, and app version.</li>
+            <li><strong>Usage data</strong> — features you use, actions you take, session length, and interaction logs.</li>
+            <li><strong>Log data</strong> — IP address, access times, pages viewed, and crash diagnostics.</li>
+        </ul>
+        <h3>2.3 Permissions (Mobile)</h3>
+        <p>Depending on features you enable, the app may request access to:</p>
+        <p>
+            <span class="pill">Camera</span>
+            <span class="pill">Photos / Media</span>
+            <span class="pill">Notifications</span>
+            <span class="pill">Storage</span>
+        </p>
+        <p>These permissions are used only to deliver the related functionality and can be revoked at any time in your device settings.</p>
+    </section>
+
+    <section id="s3">
+        <h2 class="sec"><span class="num">3</span> How We Use Your Information</h2>
+        <p>We use the collected information to:</p>
+        <ul>
+            <li>Provide, operate, and maintain the Service.</li>
+            <li>Authenticate your account and secure your sessions.</li>
+            <li>Improve, personalize, and expand app features.</li>
+            <li>Understand and analyze usage trends and diagnostics.</li>
+            <li>Respond to your support requests and communications.</li>
+            <li>Detect, prevent, and address technical issues, fraud, or abuse.</li>
+            <li>Comply with legal obligations and enforce our terms.</li>
+        </ul>
+    </section>
+
+    <section id="s4">
+        <h2 class="sec"><span class="num">4</span> Legal Basis for Processing</h2>
+        <p>If you are located in the European Economic Area (EEA) or the United Kingdom, we process your personal data under the following legal bases:</p>
+        <ul>
+            <li><strong>Performance of a contract</strong> — to provide the Service you request.</li>
+            <li><strong>Consent</strong> — where you have given clear permission.</li>
+            <li><strong>Legitimate interests</strong> — to improve security and functionality.</li>
+            <li><strong>Legal obligation</strong> — where required by law.</li>
+        </ul>
+    </section>
+
+    <section id="s5">
+        <h2 class="sec"><span class="num">5</span> Sharing &amp; Disclosure</h2>
+        <p>We do <strong>not</strong> sell your personal information. We may share it only in these limited circumstances:</p>
+        <ul>
+            <li><strong>Service providers</strong> — trusted partners who perform services on our behalf under confidentiality obligations.</li>
+            <li><strong>Legal requirements</strong> — when required by law, subpoena, or to protect rights, property, or safety.</li>
+            <li><strong>Business transfers</strong> — in connection with a merger, acquisition, or sale of assets, with notice to you.</li>
+            <li><strong>With your consent</strong> — for any other purpose disclosed at the time of collection.</li>
+        </ul>
+    </section>
+
+    <section id="s6">
+        <h2 class="sec"><span class="num">6</span> Data Retention</h2>
+        <p>We retain your personal information only for as long as necessary to fulfill the purposes described in this policy, unless a longer retention period is required or permitted by law. When data is no longer needed, we securely delete or anonymize it.</p>
+    </section>
+
+    <section id="s7">
+        <h2 class="sec"><span class="num">7</span> Data Security</h2>
+        <p>We implement industry-standard technical and organizational measures to protect your data against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security.</p>
+        <div class="highlight">
+            We strongly encourage you to use a strong, unique password and keep your device and app updated to help protect your account.
+        </div>
+    </section>
+
+    <section id="s8">
+        <h2 class="sec"><span class="num">8</span> Your Rights &amp; Choices</h2>
+        <p>Depending on your jurisdiction, you may have the right to:</p>
+        <ul>
+            <li>Access, correct, or delete your personal information.</li>
+            <li>Object to or restrict certain processing activities.</li>
+            <li>Request data portability.</li>
+            <li>Withdraw consent where processing is based on consent.</li>
+            <li>Opt out of non-essential data collection and marketing communications.</li>
+        </ul>
+        <p>To exercise any of these rights, please contact us at the email below. We will respond within the timeframe required by applicable law.</p>
+    </section>
+
+    <section id="s9">
+        <h2 class="sec"><span class="num">9</span> Children's Privacy</h2>
+        <p>Puntomxopt is not intended for children under the age of 13 (or 16 in certain jurisdictions). We do not knowingly collect personal information from children. If we become aware that a child has provided us with personal data, we will take steps to delete it promptly.</p>
+    </section>
+
+    <section id="s10">
+        <h2 class="sec"><span class="num">10</span> Third-Party Links</h2>
+        <p>The Service may contain links to third-party websites or services that are not operated by us. We are not responsible for the privacy practices of those third parties. We encourage you to review the privacy policy of every site you visit.</p>
+    </section>
+
+    <section id="s11">
+        <h2 class="sec"><span class="num">11</span> International Data Transfers</h2>
+        <p>Your information may be transferred to and processed on servers located outside your country of residence, where data protection laws may differ. We take appropriate safeguards to ensure your data remains protected in accordance with this policy.</p>
+    </section>
+
+    <section id="s12">
+        <h2 class="sec"><span class="num">12</span> Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date. We encourage you to review this policy periodically. Material changes may be communicated to you through the app or by other means as required by law.</p>
+    </section>
+
+    <section id="s13">
+        <h2 class="sec"><span class="num">13</span> Contact Us</h2>
+        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at:</p>
+        <div class="highlight">
+            <strong>Puntomxopt</strong><br>
+            Email: <a class="mail" href="mailto:rafikul.islam200274@gmail.com">rafikul.islam200274@gmail.com</a>
+        </div>
+        <p>We will do our best to respond to your inquiry as quickly as possible.</p>
+    </section>
+
+</div>
+</div>
+
+<div class="foot">
+    <div class="brand">Puntomxopt</div>
+    <div>© 2025 Puntomxopt. All rights reserved.</div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script>
+    const btn=document.getElementById('toTop');
+    window.addEventListener('scroll',()=>{
+        if(window.scrollY>400)btn.classList.add('show');else btn.classList.remove('show');
+    });
+    btn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+
+</body>
+</html>
